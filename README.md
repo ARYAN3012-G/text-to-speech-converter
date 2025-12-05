@@ -35,7 +35,7 @@ Convert any text into natural-sounding speech and download it as an MP3 file. Bu
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/text-to-speech-converter.git
+   git clone https://github.com/ARYAN3012-G/text-to-speech-converter.git
    cd text-to-speech-converter
    ```
 
@@ -200,7 +200,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Aryan Rajesh Gadam**
 
-- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- GitHub: [@ARYAN3012-G](https://github.com/ARYAN3012-G)
 - LinkedIn: [Your LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
 
 ---
@@ -215,9 +215,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📊 Project Stats
 
-![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/text-to-speech-converter?style=social)
-![GitHub forks](https://img.shields.io/github/forks/YOUR_USERNAME/text-to-speech-converter?style=social)
-![GitHub issues](https://img.shields.io/github/issues/YOUR_USERNAME/text-to-speech-converter)
+![GitHub stars](https://img.shields.io/github/stars/ARYAN3012-G/text-to-speech-converter?style=social)
+![GitHub forks](https://img.shields.io/github/forks/ARYAN3012-G/text-to-speech-converter?style=social)
+![GitHub issues](https://img.shields.io/github/issues/ARYAN3012-G/text-to-speech-converter)
 
 ---
 
